@@ -35,3 +35,9 @@ console.log(updatePrice);
 updatePrice = newPrice(500, "5");
 console.log(updatePrice);
 
+// function call: 7
+updatePrice = newPrice(undefined, 105);
+console.log(updatePrice);
+
+j
+

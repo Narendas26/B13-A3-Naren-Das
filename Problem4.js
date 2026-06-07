@@ -11,10 +11,10 @@ function gonoVote(array) {
             }
         }
         if(y > n){
-            return 'true';
+            return ture;
         }
         else if(n > y){
-            return 'false';
+            return false;
         }
         else{
             return 'equal';
@@ -53,3 +53,9 @@ console.log(result);
 // function call: 5
 result = gonoVote(12345);
 console.log(result);
+
+
+// function call:6
+result = gonoVote({vote: 'ha', vote: 'na'});
+console.log(result);
+

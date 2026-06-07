@@ -33,3 +33,7 @@ console.log(result);
 // function call:5
 result = validOtp(12345678);
 console.log(result);
+
+// function call:6
+result = validOtp({name: 'Arijit', age:50});
+console.log(result);

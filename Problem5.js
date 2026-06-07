@@ -51,3 +51,27 @@ console.log(obj);
 //function call: 7
 obj = analyzeText("");
 console.log(obj);
+
+// function call: 8
+obj = analyzeText(50);
+console.log(obj);
+
+//function call: 9
+obj = analyzeText(["A Quick Brown fox"]);
+console.log(obj);
+
+//function call: 10
+obj = analyzeText(undefined);
+console.log(obj);
+
+//function call: 11
+obj = analyzeText(null);
+console.log(obj);
+
+// function call: 12
+obj = analyzeText(NaN);
+console.log(obj);
+
+//function call: 13
+obj = analyzeText({text: 'A Quick Brown Fox'});
+console.log(obj);
